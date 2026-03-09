@@ -1,0 +1,60 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Distribuição / build
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Ambientes virtuais
+
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+
+# Arquivos temporários
+
+# =========================
+
+*.log
+*.tmp
+*.swp
+
+# =========================
+
+# Sistema operacional
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# IDEs
+
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+
+# Arquivos de ambiente
+
+# =========================
+
+.env
+.env.*
